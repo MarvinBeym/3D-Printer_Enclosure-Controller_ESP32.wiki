@@ -1,4 +1,4 @@
-Software pages:
+## Software pages:
 
 ![](https://github.com/MarvinBeym/3D-Printer_Enclosure-Controller_ESP32/blob/master/Images/Software_Boot-Page.jpg)
 ![](https://github.com/MarvinBeym/3D-Printer_Enclosure-Controller_ESP32/blob/master/Images/Software_Main-Page.jpg)
