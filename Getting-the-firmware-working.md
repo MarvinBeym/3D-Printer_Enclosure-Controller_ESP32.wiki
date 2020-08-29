@@ -27,14 +27,9 @@ This gives you the ability to configure settings.
 4. Open VSCode and Go PIO Home -> Open Project
 - Select the ESP32 folder from the extraced source code
 - Click the button Open "ESP32"
-5. Configure to your liking. -> open the file ESP32/src/Configuration.h
-6. Now comes the tricky part:
-(this will change soon)
-- Make sure inside .platform.ini that inside lib_deps 1909 is not commented out (remove #)
-- Then compile it. This will download the Nextion library made by Bentley Born
-- Then uncomment it. Go into main.cpp and open the #include <Nextion.h> file
-- Inside of the Nextion.h file, comment out "USE_SOFTWARE_SERIAL"
-- This has to be done.
-- If you forget to comment out 1909, as soon as you try to upload/compile it will fail as the comment will be reset.
-- Then you can connect your ESP32, again make sure the settings inside .platform.ini are correct (COM port)
-- After it is uploaded you can disconnect your ESP32.
+5. Configure to your liking -> open the file ESP32/src/Configuration.h
+6. Press the PlatformIO: Upload button at the bottom.
+As soon as you compile or upload the firmware, platform.io should start loading all the needed libs.
+If you choose to Upload directly, it should compile without a problem and after a short time should be done.
+
+You can then disconnect the usb cable from the esp32 and If you haven't installed it on the pcb yet. You can do so now.
