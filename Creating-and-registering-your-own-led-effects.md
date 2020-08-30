@@ -11,7 +11,7 @@ I will name this SingleLed.
 
 First you create a .h file, in my example I will name this file singleLed.h
 You then place it inside the src/effects folder like this:
-
+![](https://github.com/MarvinBeym/3D-Printer_Enclosure-Controller_ESP32/blob/master/Images/effects%20example/making%20the%20.h%20file.jpg)
 
 Now open the file and create the file like shown below:
 (ignore errors, this is because files like FasLED.h are not included, including them is not needed usually)
@@ -38,5 +38,7 @@ and then calling FastLED.show() to show the animation.
 
 
 Now the last thing to do is include your .h file inside the EffectsLoader, increase the number of effects and register it.
+![](https://github.com/MarvinBeym/3D-Printer_Enclosure-Controller_ESP32/blob/master/Images/effects%20example/register%20new%20effect.jpg)
 
 
+After you upload the changed code to your esp32 you should be able to select it both on the display and on the webinterface.
