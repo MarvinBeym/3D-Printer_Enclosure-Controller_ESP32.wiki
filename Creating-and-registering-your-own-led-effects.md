@@ -1,10 +1,12 @@
 ## Making your own effect:
 
 Creating your own led effects is super easy.
-You only need to create a class, add your logic to make the animation, include it in the EffectsLoader, register it and increase the number of effects.
+You only need to create a class, add your logic to make the animation, 
+include it in the EffectsLoader, register it and increase the number of effects.
 
 I will show you how to create a new animation with an example.
-We are going to create an Animation that sets the 50th led (in the array) to the currently selected color. Just keeping it simple :)
+We are going to create an Animation that sets the 50th led (in the array) to the currently selected color.\
+Just keeping it simple :)
 I will name this SingleLed.
 
 (names for Class can be changed as you like)
